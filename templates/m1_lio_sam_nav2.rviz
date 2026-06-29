@@ -1,0 +1,88 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Class: rviz_default_plugins/Grid
+      Color: 160; 160; 164
+      Enabled: true
+      Name: Grid
+      Reference Frame: odom
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+      Frame Timeout: 15
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+    - Alpha: 1
+      Class: rviz_default_plugins/PointCloud2
+      Color Transformer: Intensity
+      Enabled: true
+      Name: LIO-SAM Deskewed Cloud
+      Size (Pixels): 3
+      Style: Points
+      Topic: /lio_sam/deskew/cloud_deskewed
+      Use Fixed Frame: true
+      Use rainbow: true
+    - Alpha: 0.7
+      Class: rviz_default_plugins/PointCloud2
+      Color Transformer: FlatColor
+      Enabled: true
+      Max Color: 255; 0; 0
+      Min Color: 255; 0; 0
+      Name: LIO-SAM Global Map
+      Size (Pixels): 2
+      Style: Points
+      Topic: /lio_sam/mapping/map_global
+      Use Fixed Frame: true
+    - Alpha: 1
+      Class: rviz_default_plugins/Odometry
+      Color: 0; 170; 255
+      Enabled: true
+      Keep: 100
+      Name: LIO-SAM Odometry
+      Shaft Length: 0.3
+      Shaft Radius: 0.05
+      Topic: /lio_sam/mapping/odometry
+    - Alpha: 1
+      Buffer Length: 1
+      Class: rviz_default_plugins/Path
+      Color: 25; 255; 0
+      Enabled: true
+      Name: LIO-SAM Path
+      Topic: /lio_sam/mapping/path
+    - Alpha: 0.5
+      Class: rviz_default_plugins/PointCloud2
+      Color Transformer: Intensity
+      Enabled: false
+      Name: Raw Front Lidar
+      Topic: /front_lidar
+      Style: Points
+      Size (Pixels): 2
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/SetInitialPose
+    - Class: rviz_default_plugins/SetGoal
+    - Class: rviz_default_plugins/2DGoalPose
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 20
+      Focal Point: {X: 0, Y: 0, Z: 0}
+      Name: Current View
+      Pitch: 0.5
+      Target Frame: odom
+      Yaw: 2.5
